@@ -1,0 +1,66 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ["var(--font-vazirmatn)", "ui-sans-serif", "system-ui"],
+      },
+      colors: {
+        primary: {
+          50: "#f8fafc",
+          100: "#f1f5f9",
+          200: "#e2e8f0",
+          300: "#cbd5e1",
+          400: "#94a3b8",
+          500: "#BBDCE5",
+          600: "#a5c9d4",
+          700: "#8fb5c2",
+          800: "#79a1af",
+          900: "#638d9d",
+        },
+        secondary: {
+          50: "#fefefe",
+          100: "#fdfdfd",
+          200: "#fbfbfb",
+          300: "#f8f8f8",
+          400: "#f4f4f4",
+          500: "#ECEEDF",
+          600: "#d4d7c7",
+          700: "#bcbfaf",
+          800: "#a4a797",
+          900: "#8c8f7f",
+        },
+        accent: {
+          50: "#fefcfa",
+          100: "#fef9f5",
+          200: "#fdf3eb",
+          300: "#fceee1",
+          400: "#fae8d7",
+          500: "#D9C4B0",
+          600: "#c3b09f",
+          700: "#ad9c8e",
+          800: "#97887d",
+          900: "#81746c",
+        },
+        warm: {
+          50: "#fef7f0",
+          100: "#fdeee1",
+          200: "#fbddc3",
+          300: "#f9cca5",
+          400: "#f7bb87",
+          500: "#CFAB8D",
+          600: "#ba9a7e",
+          700: "#a5896f",
+          800: "#907860",
+          900: "#7b6751",
+        },
+      },
+    },
+  },
+  plugins: [],
+};
